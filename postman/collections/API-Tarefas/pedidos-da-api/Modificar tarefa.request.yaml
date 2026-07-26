@@ -1,0 +1,15 @@
+$kind: http-request
+name: Modificar tarefa
+url: http://localhost:3333/tarefas/04707607350202
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"nome\" : \"\", //string\r
+
+    \    \"concluida\" : true //boolean\r
+
+    }"
+examples: .resources/Modificar tarefa.resources/examples
+order: 4394106341222015

@@ -1,0 +1,66 @@
+$kind: http-example
+request:
+  url: http://localhost:3333/tarefas
+  method: GET
+  body:
+    type: json
+    content: "[\r
+
+      \    {\r
+
+      \        \"id\": 0.4094998664798132,\r
+
+      \        \"nome\": \"Fazer API\",\r
+
+      \        \"concluida\": false\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"id\": 0.8170994127723495,\r
+
+      \        \"nome\": \"Estudar express\",\r
+
+      \        \"concluida\": false\r
+
+      \    },\r
+
+      \    {\r
+
+      \        \"id\": 0.2371158028442233,\r
+
+      \        \"nome\": \"Treinar\",\r
+
+      \        \"concluida\": false\r
+
+      \    }\r
+
+      ]"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    x-powered-by: Express
+    content-type: application/json; charset=utf-8
+    content-length: "131"
+    etag: W/"83-8m9MUlM6rwI+VKtOjb1QZ622vio"
+    date: Sun, 26 Jul 2026 21:46:26 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      [
+        {
+          "id": 0.9118263458524923,
+          "nome": "Limpar casa",
+          "concluida": false
+        },
+        {
+          "id": 0.5755798938322956,
+          "nome": "Limpar casa",
+          "concluida": false
+        }
+      ]
+order: 1785102442821

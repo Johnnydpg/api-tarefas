@@ -1,0 +1,31 @@
+$kind: http-example
+request:
+  url: http://localhost:3333/tarefas/04707607350202
+  method: PUT
+  body:
+    type: json
+    content: "{\r
+
+      \    \"nome\" : \"Arrumar casa\",\r
+
+      \    \"concluida\" : true\r
+
+      }"
+response:
+  statusCode: 404
+  statusText: Not Found
+  headers:
+    x-powered-by: Express
+    content-type: application/json; charset=utf-8
+    content-length: "33"
+    etag: W/"21-tNhdPiWvx53S8jTyDUjKipOGugY"
+    date: Sun, 26 Jul 2026 21:51:42 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "erro": "Tarefa não encontrada"
+      }
+order: 2518793268517879
