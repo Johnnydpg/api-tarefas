@@ -1,0 +1,25 @@
+$kind: http-example
+request:
+  url: http://localhost:3333/tarefas
+  method: POST
+  body:
+    type: json
+    content: "{}"
+response:
+  statusCode: 400
+  statusText: Bad Request
+  headers:
+    x-powered-by: Express
+    content-type: application/json; charset=utf-8
+    content-length: "47"
+    etag: W/"2f-g2Pbhhfq+uGsY6UtVUV6WfFD81A"
+    date: Sun, 26 Jul 2026 21:44:04 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "erro": "É necessário um nome para a tarefa"
+      }
+order: 952187253053833

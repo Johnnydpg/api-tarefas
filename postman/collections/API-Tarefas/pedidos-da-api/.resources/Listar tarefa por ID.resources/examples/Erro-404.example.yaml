@@ -1,0 +1,33 @@
+$kind: http-example
+request:
+  url: http://localhost:3333/tarefas/0.8170994127723495
+  method: GET
+  body:
+    type: json
+    content: "{\r
+
+      \    \"id\": 0.8170994127723495,\r
+
+      \    \"nome\": \"Estudar express\",\r
+
+      \    \"concluida\": false\r
+
+      }"
+response:
+  statusCode: 404
+  statusText: Not Found
+  headers:
+    x-powered-by: Express
+    content-type: application/json; charset=utf-8
+    content-length: "47"
+    etag: W/"2f-HZIMWpW9krzxjqAHITDT9SQKdkc"
+    date: Sun, 26 Jul 2026 21:49:08 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "erro": "É necessário que a tarefa exista !"
+      }
+order: 3827881694755810

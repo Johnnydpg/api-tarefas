@@ -1,0 +1,5 @@
+workspace:
+  id: 50f33953-0172-421e-837a-f66c7d4c9866
+cloudResources:
+  collections:
+    ../postman/collections/API-Tarefas: 56912832-54fa1c6d-0d41-4266-9c74-6a9042efb3e3

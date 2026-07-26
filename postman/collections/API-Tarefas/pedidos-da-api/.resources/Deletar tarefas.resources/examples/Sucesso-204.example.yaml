@@ -1,0 +1,23 @@
+$kind: http-example
+request:
+  url: http://localhost:3333/tarefas/0.5755798938322956
+  method: DELETE
+  body:
+    type: json
+    content: "{\r
+
+      \    \"id\" : 0.2371158028442233\r
+
+      }"
+response:
+  statusCode: 204
+  statusText: No Content
+  headers:
+    x-powered-by: Express
+    date: Sun, 26 Jul 2026 21:46:55 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: text
+    content: ""
+order: 1785102742312

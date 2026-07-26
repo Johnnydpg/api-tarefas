@@ -1,0 +1,17 @@
+$kind: http-request
+name: Listar tarefa por ID
+url: http://localhost:3333/tarefas/0.8170994127723495
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \    \"id\": 0, //number\r
+
+    \    \"nome\": \"\", //string\r
+
+    \    \"concluida\": false //boolean\r
+
+    }"
+examples: .resources/Listar tarefa por ID.resources/examples
+order: 4360259363820732

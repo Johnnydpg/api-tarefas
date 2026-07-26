@@ -1,0 +1,9 @@
+$kind: http-request
+name: Deletar tarefas
+url: http://localhost:3333/tarefas/20495409594043
+method: DELETE
+body:
+  type: json
+  content: "{\r\n    \"id\" : 0 //number\r\n}"
+examples: .resources/Deletar tarefas.resources/examples
+order: 4413516066191260

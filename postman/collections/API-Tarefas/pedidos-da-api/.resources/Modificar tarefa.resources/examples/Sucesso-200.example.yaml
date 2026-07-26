@@ -1,0 +1,33 @@
+$kind: http-example
+request:
+  url: http://localhost:3333/tarefas/0.9118263458524923
+  method: PUT
+  body:
+    type: json
+    content: "{\r
+
+      \    \"nome\" : \"Arrumar casa\",\r
+
+      \    \"concluida\" : true\r
+
+      }"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    x-powered-by: Express
+    content-type: application/json; charset=utf-8
+    content-length: "64"
+    etag: W/"40-6Ui5jpkFg9oH7UcOxgeqH0qiXTw"
+    date: Sun, 26 Jul 2026 21:50:16 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "id": 0.9118263458524923,
+        "nome": "Arrumar casa",
+        "concluida": true
+      }
+order: 1785102619559

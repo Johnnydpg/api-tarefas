@@ -1,0 +1,29 @@
+$kind: http-example
+request:
+  url: http://localhost:3333/tarefas/20495409594043
+  method: DELETE
+  body:
+    type: json
+    content: "{\r
+
+      \    \"id\" : 0.2371158028442233\r
+
+      }"
+response:
+  statusCode: 404
+  statusText: Not Found
+  headers:
+    x-powered-by: Express
+    content-type: application/json; charset=utf-8
+    content-length: "33"
+    etag: W/"21-tNhdPiWvx53S8jTyDUjKipOGugY"
+    date: Sun, 26 Jul 2026 21:52:45 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "erro": "Tarefa não encontrada"
+      }
+order: 940229181077811

@@ -1,0 +1,31 @@
+$kind: http-example
+request:
+  url: http://localhost:3333/tarefas
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \    \"nome\" : \"Limpar casa\"\r
+
+      }"
+response:
+  statusCode: 201
+  statusText: Created
+  headers:
+    x-powered-by: Express
+    content-type: application/json; charset=utf-8
+    content-length: "64"
+    etag: W/"40-nWexF4KsAuu6bM+4ly/RrWs0hfw"
+    date: Sun, 26 Jul 2026 21:34:13 GMT
+    connection: keep-alive
+    keep-alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "id": 0.9118263458524923,
+        "nome": "Limpar casa",
+        "concluida": false
+      }
+order: 1785101656771

@@ -1,0 +1,31 @@
+$kind: http-request
+name: Listar tarefas
+url: http://localhost:3333/tarefas
+method: GET
+body:
+  type: json
+  content: "[\r
+
+    \    {\r
+
+    \        \"id\": 0, //number\r
+
+    \        \"nome\": \"\", //string\r
+
+    \        \"concluida\": false  //boolean\r
+
+    \    },\r
+
+    \    {\r
+
+    \        \"id\": 0, //number\r
+
+    \        \"nome\": \"\", //string\r
+
+    \        \"concluida\": false  //boolean\r
+
+    \    }\r
+
+    ]"
+examples: .resources/Listar tarefas.resources/examples
+order: 112332625061075
