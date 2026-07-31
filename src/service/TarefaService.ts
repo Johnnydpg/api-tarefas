@@ -1,45 +1,25 @@
-import type { Tarefa } from "../types/type.js";
-interface criarTarefa{
-    nome: string
+import {prisma} from "../config/prismaClient"
+interface createTaskDTO{
+    title: string
 }
-let bancoDeDadosArray:Tarefa[] = [];
-class TarefaService{
-    create({nome}:criarTarefa){
-        if(!nome){
+class tarefaService{
+    async create(data:createTaskDTO){
+        if(data.title.trim() === ""){
             throw new Error("É necessário um nome para a tarefa");
         }
-        const novaTarefa = {id : Math.random(), nome, concluida: false};
-        bancoDeDadosArray.push(novaTarefa);
-        return novaTarefa;
+        return prisma.task.create({data,});
     }
-    list(concluida?:boolean):Tarefa[]{
-        if(concluida === undefined)
-            return bancoDeDadosArray;
-
-        return bancoDeDadosArray.filter(tarefa=>tarefa.concluida===concluida);
+    async getAll(completed?:boolean){
+        return prisma.task.findMany( {where : completed !== undefined? {completed} : {}});
     }
-    findById(id:number): Tarefa{
-        const tarefaId = bancoDeDadosArray.find(tarefa => tarefa.id === id)
-        if(tarefaId === undefined){
-            throw new Error("É necessário que a tarefa exista !");
-        }
-        return tarefaId;
+    async getById(id:number){
+        return prisma.task.findUnique({where : { id }});
     }
-    edit(id:number, nome:string, concluida:boolean): Tarefa | undefined {
-        const tarefaEditada = bancoDeDadosArray.find(tarefa=> tarefa.id === id);
-        if(!tarefaEditada){
-            throw new Error("Tarefa não encontrada");
-        }
-        tarefaEditada.nome = nome;
-        tarefaEditada.concluida = concluida;
-        return tarefaEditada;
+    async edit(id:number, title:string, completed:boolean) {
+        return prisma.task.update({where : { id }, data: {title, completed}});
     }
-    delete(id:number): void{
-        const tarefaDeletada = bancoDeDadosArray.find(tarefa=> tarefa.id === id);
-        if(!tarefaDeletada){
-            throw new Error ("Tarefa não encontrada");
-        }
-        bancoDeDadosArray = bancoDeDadosArray.filter(tarefa => tarefa.id !== id);
+    async delete(id:number): Promise<void>{
+        await prisma.task.delete({ where : {id}})
     }
 }
-export {TarefaService};
+export {tarefaService};
